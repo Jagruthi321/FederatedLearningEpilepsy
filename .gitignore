@@ -1,0 +1,16 @@
+# Ignore all data files
+data/raw/*
+data/processed/*
+data/processed_merged/*
+
+# Keep structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Ignore models
+saved_models/
+
+# Ignore env & cache
+venv/
+__pycache__/
+*.pyc
